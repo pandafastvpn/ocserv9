@@ -26,8 +26,8 @@
 
 ```bash
 apt update && apt install git sudo -y
-git clone  https://github.com/pandafastvpn/ocserv-web.git
-cd ocserv-web
+git clone  https://github.com/pandafastvpn/ocserv9.git
+cd ocserv9
 sudo bash install.sh
 ```
 
